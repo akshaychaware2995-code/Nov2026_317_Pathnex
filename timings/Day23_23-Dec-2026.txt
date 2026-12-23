@@ -1,0 +1,12 @@
+## What I did today
+# 2 hour GitLab CI/CD, Ansible, Argo CD, helm, Kubernetes, Terraform
+# 30 mins coding
+# 1 hours English speaking
+# 2 hours - 2 set question
+
+
+## Tomorrow's Task
+# 2 hour Jenkins CI/CD, GitLab CI/CD, Ansible, Argo CD, helm, Kubernetes, Terraform
+# 1 hour coding
+# 1 hour English reading
+# 2 hour Question Paper
