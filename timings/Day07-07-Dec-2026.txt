@@ -1,0 +1,12 @@
+## What i Did today
+# 2 hour - Revised Linux, Linux Commands, Git & git Commands,AWS basic concepts
+# 2 hour - Coding
+# 1 hour - Watching english movies
+# 2 hour - Watching previous months video of AWS
+
+## Tommarow's task
+# AWS basic concepts like VPC,IAM,S3,Route53,Session Manager,Cloudtrail,AWS keys, AWS System manager, Amazon RDS.
+# 2 hour - coding
+# 2 hour watching previous months video of AWS 
+# 1 hour - 2 set question paper
+
